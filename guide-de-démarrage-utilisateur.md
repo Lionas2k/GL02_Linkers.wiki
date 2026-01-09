@@ -1,4 +1,4 @@
-## 5. Installation
+## 1. Installation
 
 ```
 git clone https://github.com/alexiszott/GL02_Linkers.git
@@ -14,7 +14,7 @@ node src/cli/index.js --help
 
 ---
 
-## 6. Utilisation de la CLI
+## 2. Utilisation de la CLI
 
 Toutes les commandes suivent la forme :
 ```
