@@ -1,4 +1,4 @@
-## 2. Architecture générale
+## 1. Architecture générale
 
 Architecture modulaire, claire et extensible :
 
@@ -24,7 +24,7 @@ Flux général :
 
 ---
 
-## 4. Structure du projet
+## 2. Structure du projet
 
 ```
 src/
@@ -57,7 +57,7 @@ tests/
 
 ---
 
-## 7. Tests (Jest)
+## 3. Tests (Jest)
 
 Lancer tous les tests :
 
